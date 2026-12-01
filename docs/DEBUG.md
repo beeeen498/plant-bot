@@ -1,3 +1,11 @@
+## 2026-12-01 — `supabase login` fails when run with `!`
+
+- Symptom: `! supabase login` in Claude Code stopped immediately, no browser opened
+- Error: LoginMissingTokenError: Cannot use automatic login flow inside non-TTY environments
+- Cause: the `!` prefix runs commands without a real terminal (TTY), so the CLI can't wait for the browser approval
+- Fix: ran `supabase login` and `supabase link` in the Terminal app instead; the token is saved in the macOS keychain and works everywhere
+- Lesson: commands that ask questions or open a browser need a real terminal; don't pass secrets with `--token` (it lands in shell history)
+
 ## 2026-12-01 — context7 MCP fails to connect inside plant-bot
 
 - Symptom: /mcp showed context7 "failed, Connection closed" in the plant-bot session; `claude mcp list` worked from ~

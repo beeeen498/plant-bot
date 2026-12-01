@@ -32,7 +32,7 @@ Target: full-stack web developer roles with AI knowledge.
 
 - [x] Start working with branches + pull requests (no more committing straight to main)
 - [ ] Tables: plants, care_rules, activity_log
-- [ ] Database migrations saved in Git
+- [x] Database migrations saved in Git
 - [ ] Shared types + Zod schemas in @plant-bot/shared
 - [ ] API: list, add, edit plants
 - [ ] API: log an activity
