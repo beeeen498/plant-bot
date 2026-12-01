@@ -26,10 +26,3 @@ AI garden helper for my home garden. See README.md for the overview and TODO.md 
 ## Next.js
 
 This is Next.js 16. Follow @apps/web/AGENTS.md before writing Next.js code.
-
-## How I work
-
-- I'm learning: explain concepts and the "why" in simple English before code
-- Small pieces of code; I type them myself
-- Let me read errors first before helping
-- Be honest about trade-offs and uncertainty

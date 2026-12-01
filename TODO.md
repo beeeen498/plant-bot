@@ -6,7 +6,7 @@ Target: full-stack web developer roles with AI knowledge.
 
 ## 📍 Current focus
 
-- Phase 1: Backend core — learning the branch and PR flow, then the first tables.
+- Phase 1: Backend core — database tables (plants, care_rules, activity_log) + migrations
 
 ---
 
@@ -30,7 +30,7 @@ Target: full-stack web developer roles with AI knowledge.
 
 ## Phase 1: Backend core
 
-- [ ] Start working with branches + pull requests (no more committing straight to main)
+- [x] Start working with branches + pull requests (no more committing straight to main)
 - [ ] Tables: plants, care_rules, activity_log
 - [ ] Database migrations saved in Git
 - [ ] Shared types + Zod schemas in @plant-bot/shared
@@ -155,7 +155,10 @@ Target: full-stack web developer roles with AI knowledge.
 - Real-world development practices (branches, pull requests, linting, environment variables, tests, CI); Conventional Commits for messages (feat:, fix:, chore:)
 - Python AI service (FastAPI) for agents, RAG and evaluations; the rest stays TypeScript
 - Angular not used here; maybe a small Angular project later if job listings require it
+- Git flow: branch per change (`type/short-description`), PR into main, squash and merge, delete the branch after
 
 ## 📝 Session log
 
 - 2026-11-10 — Checked Mac tools (Homebrew, Git, Node via nvm, pnpm, VS Code). Fixed pnpm to use the Homebrew copy. Changed plan to web-first. Built the monorepo root (Git, package.json, pnpm-workspace.yaml, .gitignore), created @plant-bot/shared and @plant-bot/web (Next.js 16), folded web into the workspace (one lockfile), pushed to GitHub, deployed to Vercel. Learned: monorepo purpose, workspaces, lockfiles, install-script security (allowBuilds), scoped package names, hydration warnings from browser extensions, Conventional Commits. Then created the Supabase project; env vars in .env.local and Vercel (publishable key as Config); added README, .env.example, .nvmrc, CLAUDE.md; linked the repo to the Claude project. Learned: environment variables, NEXT*PUBLIC* prefix, publishable vs secret keys, .gitignore exceptions (!).
+
+- 2026-11-12 — Started Phase 1. First full branch → PR → merge loop (PR #1). Learned: branches, upstream (`-u`), staging area, reading diffs, HEAD, commit IDs, pull requests vs. `git pull`, Vercel preview deployments, merge vs. squash vs. rebase, fast-forward, `git branch -d`, `git fetch --prune`.
