@@ -7,11 +7,13 @@ AI garden helper for my home garden. See README.md for the overview and TODO.md 
 - `apps/web`: Next.js (website pages + API routes), deployed on Vercel
 - `packages/shared`: shared types and Zod schemas (`@plant-bot/shared`)
 - `services/ai`: Python AI service (Phase 7, not managed by pnpm)
+- `docs/`: DEVLOG, DEBUG, decisions (ADRs), notes
 
 ## Commands (run from the root)
 
 - `pnpm install`: install everything
 - `pnpm --filter @plant-bot/web dev`: run the website locally
+- `pnpm lint` / `pnpm typecheck`: checks before a pull request (CI runs the same)
 
 ## Conventions
 

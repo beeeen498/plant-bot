@@ -1,5 +1,41 @@
+# Dependencies
 node_modules/
+.pnpm-store/
+
+# Secrets 
 .env
 .env*.local
+.env.*
+!.env.example
+*.pem
+
+# Build output
 .next/
+dist/
+build/
+out/
+
+# Testing
+coverage/
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Mac and editors
 .DS_Store
+.idea/
+
+# Deployment
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+.claude/settings.local.json
