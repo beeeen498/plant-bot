@@ -18,3 +18,16 @@ Live: https://plant-bot-iota.vercel.app
 2. `pnpm install`
 3. `cp apps/web/.env.example apps/web/.env.local`, then fill in your Supabase URL and publishable key
 4. `pnpm --filter @plant-bot/web dev`
+
+## Project structure
+
+- `apps/web`: Next.js website and API
+- `packages/shared`: shared types and Zod schemas
+- `docs/`: dev log, bug log, decisions
+
+## Docs
+
+- [Roadmap](TODO.md)
+- [Dev log](docs/DEVLOG.md)
+- [Bug log](docs/DEBUG.md)
+- [Decisions](docs/decisions/)
